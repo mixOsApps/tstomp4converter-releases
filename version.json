@@ -1,7 +1,7 @@
 {
-    "versionCode":  13,
-    "versionName":  "1.14.1",
-    "apkUrl":  "https://github.com/mixOsApps/tstomp4converter-releases/releases/download/v1.14.1/convert-and-download-1.14.1.apk",
-    "releaseNotes":  "A cancelled update download now carries on where it stopped, even after the app was closed.",
+    "versionCode":  14,
+    "versionName":  "1.15.0",
+    "apkUrl":  "https://github.com/mixOsApps/tstomp4converter-releases/releases/download/v1.15.0/convert-and-download-1.15.0.apk",
+    "releaseNotes":  "Convert queue: no crash on X, add files while converting, per-file progress and size estimate. MB shown on downloads, new \"Convert and Download\" folders, better X links, SRT subtitle download, failed-download log, browser tabs, and a compressor for WhatsApp/Messenger.",
     "forceUpdate":  false
 }
