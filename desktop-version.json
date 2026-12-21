@@ -1,1 +1,8 @@
-{"versionName":"0.5.0","versionCode":500,"msiUrl":"https://github.com/mixOsApps/tstomp4converter-releases/releases/download/desktop-v0.5.0/convert-and-download-desktop-0.5.0.msi","sha256":"0ca4e39844060c4f49bb368ca93af972cea914eef040d339f984876520208b07","sizeBytes":67563652,"notes":"Send logins to phone: your site logins reach the Android app over hotspot, USB tethering or Wi-Fi."}
+{
+  "versionName": "0.5.1",
+  "versionCode": 501,
+  "msiUrl": "https://github.com/mixOsApps/tstomp4converter-releases/releases/download/desktop-v0.5.1/convert-and-download-desktop-0.5.1.msi",
+  "sha256": "23e0e91d033b2127dab3dab61e07bfd6222ec2a836ed1c8ce01b70f5d262b433",
+  "sizeBytes": 67563652,
+  "notes": "Compress no longer fails: the two-pass size encode now finishes and saves the file."
+}
