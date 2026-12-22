@@ -1,7 +1,7 @@
 {
-    "versionCode":  17,
-    "versionName":  "1.17.1",
-    "apkUrl":  "https://github.com/mixOsApps/tstomp4converter-releases/releases/download/v1.17.1/convert-and-download-1.17.1.apk",
-    "releaseNotes":  "Logins from your PC now works on Android 17: allow \"Nearby devices\" when you tap Start.",
+    "versionCode":  18,
+    "versionName":  "1.17.2",
+    "apkUrl":  "https://github.com/mixOsApps/tstomp4converter-releases/releases/download/v1.17.2/convert-and-download-1.17.2.apk",
+    "releaseNotes":  "Maintenance update: newer video player and Android libraries (Windows: 0.5.2). Nothing changes in how the app works.",
     "forceUpdate":  false
 }
