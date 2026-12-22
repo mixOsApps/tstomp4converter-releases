@@ -1,7 +1,7 @@
 {
-    "versionCode":  16,
-    "versionName":  "1.17.0",
-    "apkUrl":  "https://github.com/mixOsApps/tstomp4converter-releases/releases/download/v1.17.0/convert-and-download-1.17.0.apk",
-    "releaseNotes":  "Logins from your PC: receive your site logins from the Windows app over hotspot, USB tethering or Wi-Fi, for the browser and downloads.",
+    "versionCode":  17,
+    "versionName":  "1.17.1",
+    "apkUrl":  "https://github.com/mixOsApps/tstomp4converter-releases/releases/download/v1.17.1/convert-and-download-1.17.1.apk",
+    "releaseNotes":  "Logins from your PC now works on Android 17: allow \"Nearby devices\" when you tap Start.",
     "forceUpdate":  false
 }
