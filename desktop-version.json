@@ -1,8 +1,8 @@
 {
-  "versionName": "0.5.1",
-  "versionCode": 501,
-  "msiUrl": "https://github.com/mixOsApps/tstomp4converter-releases/releases/download/desktop-v0.5.1/convert-and-download-desktop-0.5.1.msi",
-  "sha256": "23e0e91d033b2127dab3dab61e07bfd6222ec2a836ed1c8ce01b70f5d262b433",
-  "sizeBytes": 67563652,
-  "notes": "Compress no longer fails: the two-pass size encode now finishes and saves the file."
+  "versionName": "0.5.2",
+  "versionCode": 502,
+  "msiUrl": "https://github.com/mixOsApps/tstomp4converter-releases/releases/download/desktop-v0.5.2/convert-and-download-desktop-0.5.2.msi",
+  "sha256": "13bc3fafd762e8ccaf040a1abd34c39d0d71d3a791c3a75f1739b39af275bd5f",
+  "sizeBytes": 67612804,
+  "notes": "Maintenance update: newer build tools. Nothing changes in how the app works."
 }
