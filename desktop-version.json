@@ -1,8 +1,8 @@
 {
-  "versionName": "0.6.0",
-  "versionCode": 600,
-  "msiUrl": "https://github.com/mixOsApps/tstomp4converter-releases/releases/download/desktop-v0.6.0/convert-and-download-desktop-0.6.0.msi",
-  "sha256": "7d4cf22fa2fd1e6353a55661d0956a77a01d39098dd8564b02d93caf2d508a37",
-  "sizeBytes": 67698820,
-  "notes": "New: paste a playlist, channel or profile link, choose how many videos, and each one joins the queue. Fixed: a download whose video and sound can't be joined now says so instead of saving only the sound. (Android: 1.18.0)"
+  "versionName": "0.7.0",
+  "versionCode": 700,
+  "msiUrl": "https://github.com/mixOsApps/tstomp4converter-releases/releases/download/desktop-v0.7.0/convert-and-download-desktop-0.7.0.msi",
+  "sha256": "28ca0a788c1d3a113bbdc1599913d14c8c3a5e7ced9561ac469e961abfcbb76b",
+  "sizeBytes": 67707012,
+  "notes": "New: on a playlist, channel or profile page, the Browser tab asks how many videos you want and queues each one. (Android: 1.19.0)"
 }
