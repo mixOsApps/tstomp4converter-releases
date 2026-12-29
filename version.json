@@ -1,7 +1,7 @@
 {
-    "versionCode":  19,
-    "versionName":  "1.18.0",
-    "apkUrl":  "https://github.com/mixOsApps/tstomp4converter-releases/releases/download/v1.18.0/convert-and-download-1.18.0.apk",
-    "releaseNotes":  "New: paste a playlist, channel or profile link, choose how many videos, and each one joins the queue. Fixed: a download whose video and sound can\u0027t be joined now says so instead of saving only the sound. (Windows: 0.6.0)",
+    "versionCode":  20,
+    "versionName":  "1.19.0",
+    "apkUrl":  "https://github.com/mixOsApps/tstomp4converter-releases/releases/download/v1.19.0/convert-and-download-1.19.0.apk",
+    "releaseNotes":  "New: on a playlist, channel or profile page, the Browser tab asks how many videos you want and queues each one. Fixed: \"Download this page\" now takes the page you are on after moving around inside a site. (Windows: 0.7.0)",
     "forceUpdate":  false
 }
