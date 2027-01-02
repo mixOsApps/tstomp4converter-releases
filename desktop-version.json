@@ -1,8 +1,8 @@
 {
-  "versionName": "0.8.0",
-  "versionCode": 800,
-  "msiUrl": "https://github.com/mixOsApps/tstomp4converter-releases/releases/download/desktop-v0.8.0/convert-and-download-desktop-0.8.0.msi",
-  "sha256": "e62a1e96da0fa9d6e12ffb998af2143f87aba1f7f5fef25d37dee991aa363dcd",
-  "sizeBytes": 68145336,
-  "notes": "New: videos the built-in browser cannot play can be opened in an Edge window (\"Open in Edge\"), and the files found there appear in the app to download. Needs Microsoft Edge."
+  "versionName": "0.7.0",
+  "versionCode": 700,
+  "msiUrl": "https://github.com/mixOsApps/tstomp4converter-releases/releases/download/desktop-v0.7.0/convert-and-download-desktop-0.7.0.msi",
+  "sha256": "28ca0a788c1d3a113bbdc1599913d14c8c3a5e7ced9561ac469e961abfcbb76b",
+  "sizeBytes": 67707012,
+  "notes": "New: on a playlist, channel or profile page, the Browser tab asks how many videos you want and queues each one. (Android: 1.19.0)"
 }
